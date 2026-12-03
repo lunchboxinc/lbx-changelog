@@ -1,3 +1,7 @@
+## v1.10.19 - <span class="utc-date">2026-12-03T16:43:26Z</span>
+
+LBX-30487 - fix: guest phone verification stuck loader and stale phone on resubmit
+
 ## v1.10.18 - <span class="utc-date">2026-11-24T14:28:53Z</span>
 
 LBX-30436 - fix: show item name in upsell added-to-cart toast
