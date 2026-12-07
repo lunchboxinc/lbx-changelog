@@ -1,3 +1,7 @@
+## v1.11.2 - <span class="utc-date">2026-12-07T14:50:15Z</span>
+
+LBX-30484 - feat: read the GTM id from stores/configuration instead of the build env
+
 ## v1.11.1 - <span class="utc-date">2026-12-07T14:49:27Z</span>
 
 LBX-30648 - fix(deps): update vue-i18n, dompurify and cross-spawn
