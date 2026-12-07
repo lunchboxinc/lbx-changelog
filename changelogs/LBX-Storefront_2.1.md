@@ -1,3 +1,7 @@
+## v1.10.20 - <span class="utc-date">2026-12-07T10:23:03Z</span>
+
+LBX-28545 - feat(checkout): add order handoff deep link to checkout
+
 ## v1.10.19 - <span class="utc-date">2026-12-03T16:43:26Z</span>
 
 LBX-30487 - fix: guest phone verification stuck loader and stale phone on resubmit
