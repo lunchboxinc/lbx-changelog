@@ -1,3 +1,7 @@
+## v1.11.1 - <span class="utc-date">2026-12-07T14:49:27Z</span>
+
+LBX-30648 - fix(deps): update vue-i18n, dompurify and cross-spawn
+
 ## v1.11.0 - <span class="utc-date">2026-12-07T11:25:53Z</span>
 
 feat: lbx-30371 cookie consent
