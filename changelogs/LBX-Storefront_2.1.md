@@ -1,3 +1,7 @@
+## v1.11.0 - <span class="utc-date">2026-12-07T11:25:53Z</span>
+
+feat: lbx-30371 cookie consent
+
 ## v1.10.20 - <span class="utc-date">2026-12-07T10:23:03Z</span>
 
 LBX-28545 - feat(checkout): add order handoff deep link to checkout
