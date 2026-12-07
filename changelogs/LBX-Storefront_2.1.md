@@ -1,3 +1,7 @@
+## v1.11.3 - <span class="utc-date">2026-12-07T16:34:12Z</span>
+
+LBX-30474 - fix: inject tenant SEO meta into initial HTML via edge function
+
 ## v1.11.2 - <span class="utc-date">2026-12-07T14:50:15Z</span>
 
 LBX-30484 - feat: read the GTM id from stores/configuration instead of the build env
