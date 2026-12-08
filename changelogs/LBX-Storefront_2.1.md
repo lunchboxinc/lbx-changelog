@@ -1,3 +1,7 @@
+## v1.11.4 - <span class="utc-date">2026-12-08T12:18:29Z</span>
+
+LBX-30651 - fix(deps): resolve dev-only Dependabot alerts
+
 ## v1.11.3 - <span class="utc-date">2026-12-07T16:34:12Z</span>
 
 LBX-30474 - fix: inject tenant SEO meta into initial HTML via edge function
