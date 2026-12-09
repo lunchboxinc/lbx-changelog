@@ -1,3 +1,7 @@
+## v1.11.5 - <span class="utc-date">2026-12-09T17:08:34Z</span>
+
+LBX-30665 - fix(deps): resolve glob Dependabot alert #279
+
 ## v1.11.4 - <span class="utc-date">2026-12-08T12:18:29Z</span>
 
 LBX-30651 - fix(deps): resolve dev-only Dependabot alerts
