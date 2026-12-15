@@ -1,3 +1,7 @@
+## v1.11.6 - <span class="utc-date">2026-12-15T11:22:22Z</span>
+
+LBX-30697 - feat: block WebRTC via CSP and head script
+
 ## v1.11.5 - <span class="utc-date">2026-12-09T17:08:34Z</span>
 
 LBX-30665 - fix(deps): resolve glob Dependabot alert #279
