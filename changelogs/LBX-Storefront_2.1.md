@@ -1,3 +1,7 @@
+## v1.11.7 - <span class="utc-date">2026-12-15T14:31:34Z</span>
+
+LBX-30693 - fix: stale client recovery
+
 ## v1.11.6 - <span class="utc-date">2026-12-15T11:22:22Z</span>
 
 LBX-30697 - feat: block WebRTC via CSP and head script
