@@ -1,3 +1,7 @@
+## v1.11.8 - <span class="utc-date">2026-12-16T15:45:40Z</span>
+
+LBX-30709 - fix(deps): patch semver and css-what vulnerabilities
+
 ## v1.11.7 - <span class="utc-date">2026-12-15T14:31:34Z</span>
 
 LBX-30693 - fix: stale client recovery
