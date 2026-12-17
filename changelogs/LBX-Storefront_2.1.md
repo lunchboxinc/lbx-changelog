@@ -1,3 +1,7 @@
+## v1.11.9 - <span class="utc-date">2026-12-17T21:11:30Z</span>
+
+LBX-30732 - fix: center password reset form horizontally
+
 ## v1.11.8 - <span class="utc-date">2026-12-16T15:45:40Z</span>
 
 LBX-30709 - fix(deps): patch semver and css-what vulnerabilities
